@@ -19,7 +19,7 @@ Beamly is developed and tested on the **Canon EOS 80D**. Other EOS bodies with C
 ## Download
 
 - **Android:** [Beamly for Android 1.0.0](https://github.com/danilius/Beamly/releases/tag/android-v1.0.0) (Android 8 or later, 64-bit).
-- **Windows:** release coming soon; until then see [Building from source](Building-from-source).
+- **Windows:** [Beamly for Windows 1.0.0](https://github.com/danilius/Beamly/releases/tag/windows-v1.0.0) (64-bit Windows; nothing else to install).
 
 ## Where to start
 

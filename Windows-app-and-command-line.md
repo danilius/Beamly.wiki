@@ -1,12 +1,24 @@
 # Windows app and command line
 
-Both need the .NET 10 runtime (the desktop app needs the .NET 10 **Desktop** runtime). Connect the camera first: see [Connecting the camera](Connecting-the-camera).
+Connect the camera first: see [Connecting the camera](Connecting-the-camera).
+
+## Download
+
+Download **Beamly-1.0.0-win-x64.exe** from [Beamly for Windows 1.0.0](https://github.com/danilius/Beamly/releases/tag/windows-v1.0.0) and run it on 64-bit Windows. It includes the .NET runtime, so there is nothing else to install. The file is unsigned, so Windows SmartScreen may warn about an unknown publisher: choose **More info → Run anyway**.
+
+To check the download, run this in PowerShell and compare the result with `SHA256SUMS.txt` from the release:
+
+```powershell
+Get-FileHash .\Beamly-1.0.0-win-x64.exe -Algorithm SHA256
+```
+
+The command line is not in the release yet; it needs the .NET 10 runtime and is built from source (see [Building from source](Building-from-source)).
 
 ## Desktop app
 
 <img src="images/windows-main.png" alt="Desktop app, ready to scan" width="760">
 
-Open `Beamly.exe`. On startup Beamly looks for the camera: it tries the saved address, then searches the local network. The title bar shows the camera's name, a status word and a coloured dot: **Found** means the camera was discovered, **Camera not found** that it was not (see [The connection dot](Connecting-the-camera#the-connection-dot) for every status). A photo session is opened only when needed.
+Open `Beamly-1.0.0-win-x64.exe` (or `Beamly.exe` if you built it yourself). On startup Beamly looks for the camera: it tries the saved address, then searches the local network. The title bar shows the camera's name, a status word and a coloured dot: **Found** means the camera was discovered, **Camera not found** that it was not (see [The connection dot](Connecting-the-camera#the-connection-dot) for every status). A photo session is opened only when needed.
 
 - **Download** scans and copies every missing file into dated `dd_MM_yyyy` folders (`Undated` when the camera gives no date). Existing files, including suspected partial copies, are never replaced. Below 25 % battery Beamly asks before starting.
 - **Info** scans the camera, compares it with the archive and opens **Files** without copying (the Android app calls this **Scan Camera**). **Details** shows the latest comparison.
@@ -25,7 +37,7 @@ Open `Beamly.exe`. On startup Beamly looks for the camera: it tries the saved ad
 
 
 - **Files:** flagged entries first. Choose **Needs review** to isolate them, or select rows and **Save selected to** for separate copies. **Safe to format?** lives here (see [Safe to format?](Safe-to-format)).
-- **Thumbnails:** 12 previews per page. Tick images across pages and **Download selected**.
+- **Thumbnails:** 12 previews per page; previews load in the background and appear as they arrive. Tick images across pages and **Download selected**.
 - **Downloaded:** files saved in this session, newest first.
 - **Camera:** battery, clock, card and firmware. Click the camera name in the title bar to open it without scanning photos. **Set camera clock** writes the PC's time to the camera after you confirm.
 
