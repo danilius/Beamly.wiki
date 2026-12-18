@@ -70,9 +70,9 @@ Beamly's title bar shows the camera's name with a dot beside it.
 | Dot | Status | Meaning |
 |---|---|---|
 | Green | **Found**, **Connected**, **Session complete** | The camera was discovered, is in use, or the last operation finished. |
-| Amber | **Searching for camera…**, **Connecting**, **Camera not found** | Beamly is looking for the camera, or did not find it. |
+| Amber | **Searching for camera…**, **Connecting**, **Camera not found**, **Choose camera in Settings**, **Discovery unavailable** | Beamly is looking for the camera, did not find it, found more than one, or cannot search this network. |
 | Grey | **Standby** | Nothing is talking to the camera at the moment. |
-| Red | **Check connection**, **Transfer stopped** | The last operation failed. |
+| Red | **Check connection** | The last operation failed. |
 
 The Windows app checks when it starts and whenever you use the camera; it does not poll in between.
 
