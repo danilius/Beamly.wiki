@@ -45,6 +45,8 @@ Turn on your phone's hotspot, register it on the camera as above, and open Beaml
 
 Android normally leaves a Wi-Fi network that has no internet, and the camera's network never has internet. Beamly therefore joins it itself:
 
+<img src="images/android-settings.png" alt="Camera Wi-Fi (direct) in Settings (network name and password blurred)" width="270">
+
 1. In Beamly open **Settings** (the gear) → **Camera Wi-Fi (direct)**.
 2. Enter the camera's network name and password (see [Finding the camera's password](#finding-the-cameras-password-easy-connection)).
 3. Tap **Join camera Wi-Fi** and approve the network when Android asks (only the first time).

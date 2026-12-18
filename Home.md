@@ -2,6 +2,8 @@
 
 Beamly copies photos from a Canon EOS camera over Wi-Fi and checks that every file arrived intact, without EOS Utility or Canon's Camera Connect app. It runs on Windows (a desktop app and a command line) and on Android.
 
+<img src="images/android-main.png" alt="Beamly on Android" width="270">
+
 ## What it does
 
 - **Scans the card** and compares every file with your archive, so you can see at a glance what is still missing.

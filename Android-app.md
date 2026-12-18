@@ -11,6 +11,8 @@ Install the APK from the release (or build it, see [Building from source](Buildi
 
 ## Main screen
 
+<img src="images/android-main.png" alt="Main screen, ready to scan" width="270"> <img src="images/android-scanning.png" alt="Main screen while scanning the camera" width="270">
+
 | Item | What it does |
 |---|---|
 | Camera wireframe | Rotates while Beamly talks to the camera. |
@@ -35,11 +37,17 @@ Existing files are never overwritten.
 ## Tabs
 
 ### Files
+
+<img src="images/android-files.png" alt="Files tab after Safe to format?" width="270">
+
 The result of the last scan, one row per camera file, with its status (see [Safe to format?](Safe-to-format#file-statuses)). Use the filter to show only **Needs review** or files that are **Not safe to format**. Tick files and press **Download (n)** to copy just those.
 
 **Safe to format?** checks whether every file on the card has a verified copy. See [Safe to format?](Safe-to-format).
 
 ### Thumbs
+
+<img src="images/android-thumbs.png" alt="Thumbs tab with three photos selected (photos blurred)" width="270">
+
 All photos on the card as one long scrolling grid, newest first. Thumbnails download in the background, starting with the ones on screen; tiles still loading show a spinner. Drag the scroll handle to jump far down: that area loads next. Tap photos to select them and press **Download (n)**. **⟳** reloads the thumbnails; **Clear** empties the selection.
 
 Thumbnails pause while Beamly scans or downloads, and continue afterwards.
@@ -48,9 +56,15 @@ Thumbnails pause while Beamly scans or downloads, and continue afterwards.
 Files downloaded in this session, newest first.
 
 ### Camera
+
+<img src="images/android-camera.png" alt="Camera tab (serial number blurred)" width="270">
+
 Battery, card capacity and free space, firmware, and the camera's clock compared with the phone's. **Set camera clock** writes the phone's time to the camera after you confirm; the camera's time zone and daylight saving settings are not changed.
 
 ## Settings
+
+<img src="images/android-settings.png" alt="Settings (network name and password blurred)" width="270">
+
 
 - **Camera address:** the IP address, **Discover** to search the network, **Save** to keep it.
 - **Camera Wi-Fi (direct):** joins the camera's own network. See [Connecting the camera](Connecting-the-camera#cameras-own-network-easy-connection).
