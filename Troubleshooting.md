@@ -26,9 +26,9 @@ If it still drops, look at the camera: if it has left the waiting screen or turn
 
 The 80D shows it only when you **edit the connection's settings** on the camera, not on the connection screen. See [Finding the camera's password](Connecting-the-camera#finding-the-cameras-password-easy-connection).
 
-## The connection dot is red
+## The connection dot is red (or says *Camera not found*)
 
-The camera did not answer the last check. Wake the camera and return it to the waiting screen; the dot turns green at the next check, or straight away when you scan or download.
+The camera did not answer. Wake the camera and return it to the waiting screen. On Android the dot turns green at the next check, or straight away when you scan or download. On Windows choose **Settings → Discover**, or press **Info** or **Download**. See [The connection dot](Connecting-the-camera#the-connection-dot) for what each colour and status means.
 
 ## A download stopped part-way
 

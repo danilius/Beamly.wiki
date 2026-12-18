@@ -4,7 +4,7 @@ The Android app runs on Android 8 or later (64-bit). It is tested on a Pixel 10 
 
 ## Installing
 
-Install the APK from the release (or build it, see [Building from source](Building-from-source)). On first start Beamly asks for:
+Download **Beamly-Android-1.0.0.apk** from the [latest release](https://github.com/danilius/Beamly/releases/tag/android-v1.0.0) on your phone, open it and allow the install when Android asks (or build it yourself, see [Building from source](Building-from-source)). On first start Beamly asks for:
 
 - **Notifications:** to show download progress while the screen is off.
 - **Photos and media:** to compare the camera with photos already in your gallery.

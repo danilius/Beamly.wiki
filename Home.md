@@ -16,6 +16,11 @@ Beamly copies photos from a Canon EOS camera over Wi-Fi and checks that every fi
 
 Beamly is developed and tested on the **Canon EOS 80D**. Other EOS bodies with Canon's *Connect to smartphone* Wi-Fi function are recognised but untested. Reports from other models are welcome as GitHub issues.
 
+## Download
+
+- **Android:** [Beamly for Android 1.0.0](https://github.com/danilius/Beamly/releases/tag/android-v1.0.0) (Android 8 or later, 64-bit).
+- **Windows:** release coming soon; until then see [Building from source](Building-from-source).
+
 ## Where to start
 
 1. [Connecting the camera](Connecting-the-camera): choose home Wi-Fi, your phone's hotspot or the camera's own network.

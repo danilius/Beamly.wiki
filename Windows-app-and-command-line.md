@@ -6,10 +6,10 @@ Both need the .NET 10 runtime (the desktop app needs the .NET 10 **Desktop** run
 
 <img src="images/windows-main.png" alt="Desktop app, ready to scan" width="760">
 
-Open `Beamly.exe`. On startup Beamly looks for the camera: it tries the saved address, then searches the local network. **Found** in the title bar means the camera was discovered; a photo session is opened only when needed.
+Open `Beamly.exe`. On startup Beamly looks for the camera: it tries the saved address, then searches the local network. The title bar shows the camera's name, a status word and a coloured dot: **Found** means the camera was discovered, **Camera not found** that it was not (see [The connection dot](Connecting-the-camera#the-connection-dot) for every status). A photo session is opened only when needed.
 
 - **Download** scans and copies every missing file into dated `dd_MM_yyyy` folders (`Undated` when the camera gives no date). Existing files, including suspected partial copies, are never replaced. Below 25 % battery Beamly asks before starting.
-- **Info** refreshes the comparison and opens **Files** without copying. **Details** shows the latest comparison.
+- **Info** scans the camera, compares it with the archive and opens **Files** without copying (the Android app calls this **Scan Camera**). **Details** shows the latest comparison.
 - **Change** next to the destination makes the path editable: type it or **Browse**, then **OK** or Enter. Escape cancels.
 - **Cancel** or Esc stops scans, previews and downloads. Completed files stay; the temporary file of the one in progress is removed.
 - The gear opens the camera settings: address, **Discover**, **Save**.

@@ -1,6 +1,6 @@
 # Safe to format?
 
-Formatting the card deletes every photo on it. **Safe to format?** tells you whether every one of them already has a good copy in your archive. It works from the latest scan and does not need the camera.
+Formatting the card deletes every photo on it. **Safe to format?** tells you whether every one of them already has a good copy in your archive. It works from the latest scan (**Scan Camera** on Android, **Info** or **Download** on Windows) and does not need the camera.
 
 ## What it checks
 

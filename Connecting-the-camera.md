@@ -57,10 +57,23 @@ On Windows, join the camera's network from the Wi-Fi menu like any other network
 
 ## The connection dot
 
-The camera's name in Beamly's title bar has a dot beside it:
+Beamly's title bar shows the camera's name with a dot beside it.
+
+**Android** shows just the name and the dot:
 
 - **Green:** the camera answered.
 - **Amber:** Beamly is checking.
-- **Red:** the camera did not answer. Wake it and return it to the *Connect to smartphone* screen.
+- **Red:** the camera did not answer, or refused the connection. Wake it and return it to the *Connect to smartphone* screen.
+
+**Windows** adds a word after the name, for example *EOS 80D / Found*:
+
+| Dot | Status | Meaning |
+|---|---|---|
+| Green | **Found**, **Connected**, **Session complete** | The camera was discovered, is in use, or the last operation finished. |
+| Amber | **Searching for camera…**, **Connecting**, **Camera not found** | Beamly is looking for the camera, or did not find it. |
+| Grey | **Standby** | Nothing is talking to the camera at the moment. |
+| Red | **Check connection**, **Transfer stopped** | The last operation failed. |
+
+The Windows app checks when it starts and whenever you use the camera; it does not poll in between.
 
 On Android Beamly rechecks at an interval you choose in **Settings → Connection check** (every 2 minutes by default), immediately when the camera's Wi-Fi is joined or lost, and whenever you use the camera.
