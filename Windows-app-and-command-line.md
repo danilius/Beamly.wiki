@@ -4,6 +4,8 @@ Both need the .NET 10 runtime (the desktop app needs the .NET 10 **Desktop** run
 
 ## Desktop app
 
+<img src="images/windows-main.png" alt="Desktop app, ready to scan" width="760">
+
 Open `Beamly.exe`. On startup Beamly looks for the camera: it tries the saved address, then searches the local network. **Found** in the title bar means the camera was discovered; a photo session is opened only when needed.
 
 - **Download** scans and copies every missing file into dated `dd_MM_yyyy` folders (`Undated` when the camera gives no date). Existing files, including suspected partial copies, are never replaced. Below 25 % battery Beamly asks before starting.
@@ -12,12 +14,26 @@ Open `Beamly.exe`. On startup Beamly looks for the camera: it tries the saved ad
 - **Cancel** or Esc stops scans, previews and downloads. Completed files stay; the temporary file of the one in progress is removed.
 - The gear opens the camera settings: address, **Discover**, **Save**.
 
+<img src="images/windows-change-folder.png" alt="Changing the archive folder" width="600"> <img src="images/windows-discover.png" alt="Camera settings after Discover (address blurred)" width="600">
+
+<img src="images/windows-downloading.png" alt="Downloading, with the Downloaded tab" width="760">
+
+
 ### Tabs
+
+<img src="images/windows-files.png" alt="Files tab after a scan" width="760">
+
 
 - **Files:** flagged entries first. Choose **Needs review** to isolate them, or select rows and **Save selected to** for separate copies. **Safe to format?** lives here (see [Safe to format?](Safe-to-format)).
 - **Thumbnails:** 12 previews per page. Tick images across pages and **Download selected**.
 - **Downloaded:** files saved in this session, newest first.
 - **Camera:** battery, clock, card and firmware. Click the camera name in the title bar to open it without scanning photos. **Set camera clock** writes the PC's time to the camera after you confirm.
+
+<img src="images/windows-thumbnails.png" alt="Thumbnails tab with three photos ticked" width="760">
+
+<img src="images/windows-downloaded.png" alt="Downloaded tab after a batch" width="760">
+
+<img src="images/windows-camera.png" alt="Camera tab (serial number and address blurred)" width="760">
 
 ## Command line
 
