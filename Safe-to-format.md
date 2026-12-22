@@ -23,8 +23,8 @@ These appear in **Files** after a scan:
 | Status | Meaning |
 |---|---|
 | **Match** | A copy with the same name and size is in the date folder. |
-| **Missing** | No file with this name anywhere in the archive. **Download** copies these. |
-| **Other folder** | A same-name file exists, but not in the folder for this file's capture date. Check it is really the same photo. |
+| **Missing** | **Download** copies this file. Its name is absent from the archive, or (Windows 1.0.1) the only same-name copies are in folders for different dates. |
+| **Other folder** | The capture-date folder has no copy. On Windows 1.0.1, a same-name file in a folder without a recognized date triggers review. Android 1.0.0 also flags copies in folders for other dates. |
 | **Ambiguous** | More than one candidate copy, so Beamly cannot tell which is the right one. |
 | **Possibly incomplete** | The archive copy is smaller than the camera's file: probably an interrupted copy. |
 | **Canon metadata appended** | The archive `.CR2` is larger, with the extra data that Canon software appends. Usually harmless, but the original bytes cannot be confirmed. |
